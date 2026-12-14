@@ -1,12 +1,12 @@
 [versions]
-jacksonVersion = "3.3.0"
+jacksonVersion = "3.3.1"
 kotlinMockitoVersion = "6.4.0"
 kotlinPluginVersion = "2.3.21"
 logstashVersion = "9.0"
 prometheusVersion = "1.18.0"
 springDependencyManagementVersion = "1.1.7"
 springFrameworkVersion = "4.2.0"
-springdocOpenapiVersion2 = "3.2.1"
+springdocOpenapiVersion2 = "3.3.0"
 testContainerVersion = "2.0.5"
 
 [libraries]
