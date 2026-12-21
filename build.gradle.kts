@@ -14,7 +14,7 @@ version = "0.0.1-SNAPSHOT"
 
 dependencyManagement {
     imports {
-        mavenBom("org.springframework.cloud:spring-cloud-dependencies:2026.0.0")
+        mavenBom("org.springframework.cloud:spring-cloud-dependencies:2026.0.1")
     }
     dependencies {
         dependency("tools.jackson.core:jackson-core:${libs.versions.jacksonVersion.get()}")
